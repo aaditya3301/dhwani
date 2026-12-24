@@ -85,3 +85,7 @@ Tap **Recognize sign**, keep your face, shoulders, elbows, and hands visible,
 then perform one complete sign once. The app recognizes isolated signs, not
 continuous sign-language sentences. `FLOWER` is not one of the INCLUDE classes
 and is intentionally returned as unknown.
+
+## Privacy boundaries
+
+The review branch disables Android application backup to reduce unintended copying of call records. Device-vendor transfer behavior and the encrypted store need on-device verification. Use the assistant only with appropriate call participant consent, verify captions and replies, and do not rely on it for emergency or medical communications.
